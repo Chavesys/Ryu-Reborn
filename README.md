@@ -163,3 +163,5 @@ along with Ryu Revamped. If not, see <https://www.gnu.org/licenses/>.
 *   Ryu Revamped **does not store any anime video files or user data** on its own servers.
 *   The app is provided as a tool to access publicly available information. **It is not intended to promote or facilitate piracy.** The content indexed by Ryu Revamped is readily accessible online through a standard web browser.
 *   **The user assumes full responsibility** for how they use the app and for complying with their local copyright laws. The developer is not responsible for any content accessed or downloaded by the user.
+
+This is Yerland.
